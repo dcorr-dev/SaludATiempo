@@ -11,7 +11,7 @@ que a diferencia de este proyecto usa *machine learning*.
 
 ## El problema
 
-La sepsis puede agravarse en pocas horas, el sistema público en chile tiene bastantes problemas de manejo de tiempo, una sepsis no monitoreada correctamente puede no solamente gastar tiempo necesario al personal en un hospital, Sí no que también puede salir mucho más caro solucionar un problema ya agravado. La idea es comparar cada lectura de un paciente con su valor basal y destacar quien empeora en un modelo SOFA.
+La sepsis puede agravarse en pocas horas, y el sistema público en Chile tiene bastantes problemas de manejo del tiempo. Una sepsis mal monitoreada no solo le quita tiempo valioso al personal del hospital, sino que un problema ya agravado puede salir mucho más caro de resolver. La idea es comparar cada lectura de un paciente con su valor basal en un modelo SOFA y destacar a quien empeora.
 
 ## Cómo funciona
 
